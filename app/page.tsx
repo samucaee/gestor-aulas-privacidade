@@ -15,7 +15,7 @@ export default function Home() {
         <h1>Privacidade clara.<br />Suporte humano.</h1>
         <p className="lead">
           Informações oficiais sobre o tratamento de dados e os canais de
-          atendimento do Gestor de Aulas Personal para macOS.
+          atendimento do Gestor de Aulas Personal (macOS) e do Aulas em Dia (iPhone).
         </p>
       </section>
 
@@ -29,8 +29,17 @@ export default function Home() {
           </div>
         </Link>
 
-        <Link className="feature-card accent" href="/suporte">
+        <Link className="feature-card" href="/aulas-em-dia/privacidade">
           <span className="card-number">02</span>
+          <div>
+            <h2>Privacidade — Aulas em Dia</h2>
+            <p>Política do aplicativo para iPhone: nada sai do aparelho.</p>
+            <span className="card-link">Ler política <b aria-hidden="true">→</b></span>
+          </div>
+        </Link>
+
+        <Link className="feature-card accent" href="/suporte">
+          <span className="card-number">03</span>
           <div>
             <h2>Suporte</h2>
             <p>Encontre orientações de uso, backup, restauração e atendimento.</p>
